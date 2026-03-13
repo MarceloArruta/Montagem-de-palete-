@@ -1,7 +1,7 @@
 import { Product } from "../types";
 
 export const PRODUCT_DB: Record<string, Product> = {
-  // Lt 350
+  // CLASSE: Lt 350
   "100000134": { nome: "COCA COLA LT 350 ML 12/1", altura: 13, percFardo: 100 / 22, classe: "Lt 350" },
   "100000117": { nome: "COCA COLA LT 350 ML 6/1 LEVE + PAGUE", altura: 13, percFardo: 100 / 45, classe: "Lt 350" },
   "100002005": { nome: "CC S/ACUCAR LT 350 ML 6/1LMPMBC", altura: 13, percFardo: 100 / 45, classe: "Lt 350" },
@@ -31,25 +31,27 @@ export const PRODUCT_DB: Record<string, Product> = {
   "100002195": { nome: "SPRITE S/ ACUCAR LT 350 ML 6/1", altura: 13, percFardo: 100 / 45, classe: "Lt 350" },
   "400001733": { nome: "THEREZOPOLIS GOLD LAGER LT 350ML 12/1", altura: 13, percFardo: 100 / 29, classe: "Lt 350" },
 
-  // Lt 473
+  // CLASSE: Lt 473
   "400001517": { nome: "Monster Mango Loco Lt 473 ml", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001645": { nome: "Monster Pacific Punch Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001499": { nome: "Monster Absolutely Zero Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001533": { nome: "Monster Dragon Ice Tea Limão Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001705": { nome: "Monster Dragon Tea Pêssego Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001235": { nome: "Monster Energy Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001821": { nome: "Monster Energy Zero Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001754": { nome: "Monster Khaotic Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001843": { nome: "Monster Peachy Keen Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001785": { nome: "Monster Pipeline Punch Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001863": { nome: "Monster Ultra Fiesta Mango Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001237": { nome: "Monster Ultra Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001518": { nome: "Monster Ultra Violet Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400001741": { nome: "Monster Ultra Watermelon Lt 473", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
-  "400000495": { nome: "Bavaria Latão 12/1 Lt 473", altura: 15, percFardo: 100 / 22, classe: "Lt 473" },
-  "400000494": { nome: "Kaiser Latão 12/1 Lt 473", altura: 15, percFardo: 100 / 22, classe: "Lt 473" },
+  "400001645": { nome: "Monster Pacific Punch", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001499": { nome: "Monster Absolutely Zero", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001533": { nome: "Monster Dragon Ice Tea Limão", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001705": { nome: "Monster Dragon Tea Pêssego", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001235": { nome: "Monster Energy", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001821": { nome: "Monster Energy Zero", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001754": { nome: "Monster Khaotic", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001843": { nome: "Monster Peachy Keen", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001785": { nome: "Monster Pipeline Punch", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001863": { nome: "Monster Ultra Fiesta Mango", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001237": { nome: "Monster Ultra", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001518": { nome: "Monster Ultra Violet", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400001741": { nome: "Monster Ultra Watermelon", altura: 15, percFardo: 100 / 45, classe: "Lt 473" },
+  "400000495": { nome: "Bavaria Latão", altura: 15, percFardo: 100 / 22, classe: "Lt 473" },
+  "400000494": { nome: "Kaiser Latão", altura: 15, percFardo: 100 / 22, classe: "Lt 473" },
 
-  // Pet 1500
+  // CLASSE: Pet 1500
+  "400000644": { nome: "AGUA CRYSTAL C GAS PET 500 ML 12/1", altura: 20, percFardo: 100 / 22, classe: "Pet 500" },
+  "400000646": { nome: "AGUA CRYSTAL PET 500 ML SEM GAS CX 12/1", altura: 20, percFardo: 100 / 22, classe: "Pet 500" },
   "400000645": { nome: "AGUA CRYSTAL C GAS PET 1500 ML 6/1", altura: 30, percFardo: 100 / 25, classe: "Pet 1500" },
   "400001173": { nome: "AGUA CRYSTAL NAT L+ P- PET 1500 ML 8/1", altura: 30, percFardo: 100 / 20, classe: "Pet 1500" },
   "400000647": { nome: "AGUA CRYSTAL PET 1500ML SEM GAS CX 6/1", altura: 30, percFardo: 100 / 25, classe: "Pet 1500" },
@@ -77,7 +79,7 @@ export const PRODUCT_DB: Record<string, Product> = {
   "100001766": { nome: "SPRITE FRESH LEMON 1500 ML 6/1", altura: 30, percFardo: 100 / 22, classe: "Pet 1500" },
   "100000749": { nome: "SPRITE PET 1500 ML 6/1", altura: 30, percFardo: 100 / 22, classe: "Pet 1500" },
 
-  // Pet 200
+  // CLASSE: Pet 200
   "100001062": { nome: "Coca Cola Mini Pet 200 ml", altura: 15, percFardo: 100 / 40, classe: "Pet 200" },
   "100001460": { nome: "Coca Cola Zero Mini Pet 200 ml", altura: 15, percFardo: 100 / 40, classe: "Pet 200" },
   "100001794": { nome: "Ice Tea Limão Mini Pet 200 ml", altura: 15, percFardo: 100 / 40, classe: "Pet 200" },
@@ -89,15 +91,17 @@ export const PRODUCT_DB: Record<string, Product> = {
   "100002154": { nome: "Del Valle Frut Limão Mini Pet 200 ml", altura: 15, percFardo: 100 / 40, classe: "Pet 200" },
   "100002068": { nome: "Del Valle Laranja Mini Pet 200 ml", altura: 15, percFardo: 100 / 40, classe: "Pet 200" },
   "100002070": { nome: "Del Valle Uva Mini Pet 200 ml", altura: 15, percFardo: 100 / 40, classe: "Pet 200" },
-  "400000097": { nome: "DEL VALLE KAPO ABACAXI 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "Pet 200" },
-  "400001708": { nome: "DEL VALLE KAPO CAJU 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "Pet 200" },
-  "400000103": { nome: "DEL VALLE KAPO LARANJA 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "Pet 200" },
-  "400001707": { nome: "DEL VALLE KAPO MACA 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "Pet 200" },
-  "400000099": { nome: "DEL VALLE KAPO MARACUJA 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "Pet 200" },
-  "400000101": { nome: "DEL VALLE KAPO MORANGO 200 ML12/1", altura: 15, percFardo: 100 / 28, classe: "Pet 200" },
-  "400000105": { nome: "DEL VALLE KAPO UVA 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "Pet 200" },
 
-  // TP 1000
+  // TP 200 ml 
+  "400000097": { nome: "DEL VALLE KAPO ABACAXI 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "TP 200" },
+  "400001708": { nome: "DEL VALLE KAPO CAJU 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "TP 200" },
+  "400000103": { nome: "DEL VALLE KAPO LARANJA 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "TP 200" },
+  "400001707": { nome: "DEL VALLE KAPO MACA 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "TP 200" },
+  "400000099": { nome: "DEL VALLE KAPO MARACUJA 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "TP 200" },
+  "400000101": { nome: "DEL VALLE KAPO MORANGO 200 ML12/1", altura: 15, percFardo: 100 / 28, classe: "TP 200" },
+  "400000105": { nome: "DEL VALLE KAPO UVA 200 ML 12/1", altura: 15, percFardo: 100 / 28, classe: "TP 200" },
+
+  // CLASSE: TP 1000
   "400001560": { nome: "ADES ABACAXI TP GM 1000 ML 6/1", altura: 22, percFardo: 100 / 30, classe: "TP 1000" },
   "400001455": { nome: "ADES AMENDOA COM BAUNILHA TP 1000 ML 6/1", altura: 22, percFardo: 100 / 30, classe: "TP 1000" },
   "400001453": { nome: "ADES AMENDOA TP 1000 ML 6/1", altura: 22, percFardo: 100 / 30, classe: "TP 1000" },
@@ -118,7 +122,7 @@ export const PRODUCT_DB: Record<string, Product> = {
   "400000444": { nome: "DVM NECTAR LARANJA TP 1000ML 6/1", altura: 22, percFardo: 100 / 30, classe: "TP 1000" },
   "400000433": { nome: "DVM NECTAR PESSEGO TP 1000ML 6/1", altura: 22, percFardo: 100 / 30, classe: "TP 1000" },
 
-  // Lt 310
+  // CLASSE: Lt 310
   "400001793": { nome: "COCA COLA KWAVE 310ML 6/1", altura: 13, percFardo: 100 / 50, classe: "Lt 310" },
   "100002206": { nome: "DV FRUT LARANJA LT 310 ML 6/1", altura: 13, percFardo: 100 / 50, classe: "Lt 310" },
   "100002204": { nome: "DV FRUT UVA LT 310 ML 6/1", altura: 13, percFardo: 100 / 50, classe: "Lt 310" },
@@ -126,12 +130,12 @@ export const PRODUCT_DB: Record<string, Product> = {
   "400001727": { nome: "LEMON DOU LIMAO COM SAL LT 310ML 6/1", altura: 13, percFardo: 100 / 50, classe: "Lt 310" },
   "400001725": { nome: "LEMON DOU LIMAO LT 310ML 6/1", altura: 13, percFardo: 100 / 50, classe: "Lt 310" },
 
-  // Lt 290
+  // CLASSE: Lt 290
   "400001343": { nome: "DVM NECTAR GOIABA LT 290 ML 6/1", altura: 13, percFardo: 100 / 50, classe: "Lt 290" },
   "400001341": { nome: "DVM NECTAR PESSEGO LT 290 ML 6/1", altura: 13, percFardo: 100 / 50, classe: "Lt 290" },
   "400001345": { nome: "DVM NECTAR UVA LT 290 ML 6/1", altura: 13, percFardo: 100 / 50, classe: "Lt 290" },
 
-  // Pet 450
+  // CLASSE: Pet 450
   "400001794": { nome: "CHA BRANCO LICHIA ZERO PET 450ML 6/1", altura: 20, percFardo: 100 / 48, classe: "Pet 450" },
   "400001774": { nome: "CHA VERDE LIMAO ZERO PET 450ML 6/1", altura: 20, percFardo: 100 / 48, classe: "Pet 450" },
   "100001882": { nome: "DVF FRUTAS CTRICAS PET 450ML 6/1", altura: 20, percFardo: 100 / 48, classe: "Pet 450" },
@@ -142,7 +146,7 @@ export const PRODUCT_DB: Record<string, Product> = {
   "400001465": { nome: "MATTE LEAO LIMAO WF 450 ML 6/1", altura: 20, percFardo: 100 / 48, classe: "Pet 450" },
   "400001467": { nome: "MATTE LEAO NAT WF 450 ML 6/1", altura: 20, percFardo: 100 / 48, classe: "Pet 450" },
 
-  // Pet 510/600
+  // CLASSE: Pet 510/600
   "100001705": { nome: "SPRITE FRESH LEMON 510 ML 6/1", altura: 23, percFardo: 100 / 45, classe: "Pet 510/600" },
   "100000034": { nome: "COCA COLA PET 600 ML 6/1", altura: 23, percFardo: 100 / 40, classe: "Pet 510/600" },
   "100000055": { nome: "COCA COLA ZERO PET 600 ML 6/1", altura: 23, percFardo: 100 / 40, classe: "Pet 510/600" },
@@ -151,9 +155,7 @@ export const PRODUCT_DB: Record<string, Product> = {
   "100000095": { nome: "KUAT PET 600 ML 6/1", altura: 23, percFardo: 100 / 40, classe: "Pet 510/600" },
   "100000124": { nome: "SPRITE PET 600 ML 6/1", altura: 23, percFardo: 100 / 40, classe: "Pet 510/600" },
 
-  // Pet 500
-  "400000644": { nome: "AGUA CRYSTAL C GAS PET 500 ML 12/1", altura: 20, percFardo: 100 / 22, classe: "Pet 500" },
-  "400000646": { nome: "AGUA CRYSTAL PET 500 ML SEM GAS CX 12/1", altura: 20, percFardo: 100 / 22, classe: "Pet 500" },
+  // CLASSE: Pet 500
   "400001714": { nome: "POWERADE FRUTAS TROPICAIS 500 ML 6/1", altura: 22, percFardo: 100 / 45, classe: "Pet 500" },
   "400000535": { nome: "POWERADE LARANJA 500 ML 6/1", altura: 22, percFardo: 100 / 45, classe: "Pet 500" },
   "400000703": { nome: "POWERADE LIMAO 500 ML 6/1", altura: 22, percFardo: 100 / 45, classe: "Pet 500" },
@@ -162,7 +164,7 @@ export const PRODUCT_DB: Record<string, Product> = {
   "400001765": { nome: "POWERADE TANGERINA 500ML 6/1", altura: 22, percFardo: 100 / 45, classe: "Pet 500" },
   "400000536": { nome: "POWERADE UVA 500 ML 6/1", altura: 22, percFardo: 100 / 45, classe: "Pet 500" },
 
-  // Lt 220
+  // CLASSE: Lt 220
   "100001558": { nome: "COCA COLA CAFE LT 220 ML 6/1", altura: 11, percFardo: 100 / 60, classe: "Lt 220" },
   "100001528": { nome: "COCA-COLA SLEEK LT 220 ML 12/1", altura: 11, percFardo: 100 / 30, classe: "Lt 220" },
   "100001523": { nome: "COCA-COLA ZERO SLEEK LT 220 ML 12/1", altura: 11, percFardo: 100 / 30, classe: "Lt 220" },
@@ -173,7 +175,7 @@ export const PRODUCT_DB: Record<string, Product> = {
   "400001820": { nome: "SCHWEPPES TONICA ROSE LT 220 ML 6/1", altura: 11, percFardo: 100 / 60, classe: "Lt 220" },
   "100001654": { nome: "SPRITE SLEEK LT 220 ML 12/1", altura: 11, percFardo: 100 / 30, classe: "Lt 220" },
 
-  // Pet 1000
+  // CLASSE: Pet 1000
   "100001874": { nome: "COCA COLA ORIGINAL PET 1000 ML 6/1", altura: 28, percFardo: 100 / 30, classe: "Pet 1000" },
   "100001770": { nome: "COCA COLA ZERO PET 1000 ML 6/1", altura: 28, percFardo: 100 / 30, classe: "Pet 1000" },
   "100001818": { nome: "KUAT PET 1000 ML 6/1", altura: 28, percFardo: 100 / 30, classe: "Pet 1000" },
@@ -182,7 +184,7 @@ export const PRODUCT_DB: Record<string, Product> = {
   "100001548": { nome: "DVF LARANJA PET 1000 ML 6/1", altura: 23, percFardo: 100 / 28, classe: "Pet 1000" },
   "100001549": { nome: "DVF UVA PET 1000 ML 6/1", altura: 23, percFardo: 100 / 28, classe: "Pet 1000" },
 
-  // Pet 2000
+  // CLASSE: Pet 2000
   "100001773": { nome: "COCA COLA PET 2000 ML 6/1 - LOW SUGAR", altura: 32, percFardo: 100 / 20, classe: "Pet 2000" },
   "100000051": { nome: "COCA COLA ZERO PET 2000 ML 6/1", altura: 32, percFardo: 100 / 20, classe: "Pet 2000" },
   "100001305": { nome: "FANTA GUARANA PET 2000 ML 6/1", altura: 32, percFardo: 100 / 20, classe: "Pet 2000" },
@@ -197,11 +199,11 @@ export const PRODUCT_DB: Record<string, Product> = {
   "100001824": { nome: "MP 2L 2/1 ( 1CC ORIGINAL 1FT LARANJA )", altura: 32, percFardo: 100 / 60, classe: "Pet 2000" },
   "100001891": { nome: "MP 2L 2/1 (1 CC ORIGINAL 1 KUAT)", altura: 32, percFardo: 100 / 60, classe: "Pet 2000" },
 
-  // Pet 3000
+  // CLASSE: Pet 3000
   "100001744": { nome: "COCA COLA PET 3000 MENOS ACUCAR 6/1", altura: 34, percFardo: 100 / 15, classe: "Pet 3000" },
   "100000917": { nome: "FANTA LARANJA PET 3000 ML 6/1", altura: 34, percFardo: 100 / 15, classe: "Pet 3000" },
   "100000770": { nome: "KUAT PET 3000 ML 6/1", altura: 34, percFardo: 100 / 15, classe: "Pet 3000" },
 
-  // Pet 5000
+  // CLASSE: Pet 5000
   "400000659": { nome: "AGUA CRYSTAL NAT GALAO 5000 ML 1/1", altura: 36, percFardo: 100 / 56, classe: "Pet 5000" },
 };
